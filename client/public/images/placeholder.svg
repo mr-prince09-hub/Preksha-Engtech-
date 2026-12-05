@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#20272D"/>
+  <defs>
+    <pattern id="techGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#30383E" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#techGrid)"/>
+  <circle cx="600" cy="360" r="90" fill="#2B3137" stroke="#087FC4" stroke-width="4"/>
+  <circle cx="600" cy="360" r="48" stroke="#FF6A00" stroke-width="3" stroke-dasharray="10 6"/>
+  <path d="M600 250 V290 M600 430 V470 M490 360 H530 M670 360 H710" stroke="#087FC4" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="600" cy="360" r="14" fill="#FF6A00"/>
+  <text x="600" y="510" font-family="'Manrope', 'Inter', sans-serif" font-weight="800" font-size="30" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">PREKSHA ENGTECH</text>
+  <text x="600" y="548" font-family="'Inter', sans-serif" font-weight="600" font-size="16" fill="#AEB5B9" text-anchor="middle" letter-spacing="2">PRECISION CNC &amp; VMC JOB WORK</text>
+</svg>

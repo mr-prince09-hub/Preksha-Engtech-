@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 85" width="420" height="85" fill="none">
+  <!-- Precision Engineering Emblem -->
+  <g transform="translate(10, 8)">
+    <!-- Outer Hexagon / Tool profile -->
+    <path d="M35 2 L63 18 L63 50 L35 66 L7 50 L7 18 Z" fill="#151B20" stroke="#087FC4" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Internal Machining Geometry / Cutter / Turret Accent -->
+    <circle cx="35" cy="34" r="16" fill="#087FC4" fill-opacity="0.25" stroke="#FF6A00" stroke-width="2.5" stroke-dasharray="4 2"/>
+    <path d="M35 18 L35 50 M19 34 L51 34" stroke="#5BB0E5" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="35" cy="34" r="6" fill="#FF6A00"/>
+    <!-- Precision Crosshairs / Caliper marks -->
+    <path d="M35 6 L35 12 M35 56 L35 62 M11 34 L17 34 M53 34 L59 34" stroke="#5BB0E5" stroke-width="2"/>
+  </g>
+
+  <!-- Typography -->
+  <!-- PREKSHA -->
+  <text x="88" y="44" font-family="'Manrope', 'Montserrat', 'Inter', sans-serif" font-weight="900" font-size="31" fill="#FFFFFF" letter-spacing="1.2">PREKSHA</text>
+  <!-- ENGTECH -->
+  <text x="252" y="44" font-family="'Manrope', 'Montserrat', 'Inter', sans-serif" font-weight="900" font-size="31" fill="#5BB0E5" letter-spacing="1">ENGTECH</text>
+
+  <!-- Orange Engineering Accent Bar -->
+  <rect x="88" y="52" width="315" height="2.5" fill="#FF6A00" rx="1.2"/>
+
+  <!-- Subtitle Tagline -->
+  <text x="88" y="68" font-family="'Inter', sans-serif" font-weight="700" font-size="10.5" fill="#AEB5B9" letter-spacing="2.8">PRECISION CNC &amp; VMC JOB WORK</text>
+</svg>
